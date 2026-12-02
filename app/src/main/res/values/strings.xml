@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">玻璃 Dock</string>
+    <string name="to_light">浅色玻璃</string>
+    <string name="to_dark">深色玻璃</string>
+
+    <string name="all_apps">所有应用</string>
+    <string name="preview_desktop">预览桌面</string>
+    <string name="set_home">设为默认桌面</string>
+    <string name="choose_home">选择默认桌面</string>
+    <string name="set_home_failed">打开系统设置失败，请手动到「设置 → 应用 → 默认应用 → 桌面」里选择</string>
+
+    <string name="add_to_home">添加到桌面</string>
+    <string name="add_to_dock">放到底部 Dock</string>
+    <string name="remove_from_home">从桌面移除</string>
+    <string name="remove_from_dock">移出 Dock</string>
+    <string name="remove_dock_confirm">把这个应用从底部 Dock 移出？</string>
+
+    <string name="home_added">已添加到桌面</string>
+    <string name="home_exists">已经在桌面上了</string>
+    <string name="home_removed">已从桌面移除</string>
+    <string name="home_full">桌面已满（24 个）</string>
+
+    <string name="dock_full">Dock 最多放 4 个应用</string>
+    <string name="dock_added">已加入 Dock</string>
+    <string name="dock_exists">这个应用已经在 Dock 里了</string>
+    <string name="dock_removed">已移出 Dock</string>
+
+    <string name="launch_failed">启动失败，应用可能已被卸载</string>
+    <string name="swipe_hint">在桌面任意位置向上滑，打开所有应用</string>
+</resources>
